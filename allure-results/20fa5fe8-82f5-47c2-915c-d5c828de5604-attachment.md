@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e6]:
+    - generic [ref=e8]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Sign in
+          - generic [ref=e20]:
+            - generic [ref=e22]: Don’t have an account?
+            - link "Sign up" [ref=e23] [cursor=pointer]:
+              - /url: /auth/register
+              - generic [ref=e24] [cursor=pointer]: Sign up
+          - generic [ref=e25]:
+            - generic [ref=e26]: Email address
+            - generic [ref=e29]:
+              - group
+              - textbox "Enter email address" [ref=e31]
+            - generic [ref=e32]: Password
+            - generic [ref=e35]:
+              - group
+              - textbox "Enter password" [ref=e37]
+              - button "appended action" [ref=e40] [cursor=pointer]: 󰈉
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - button "Back" [ref=e43] [cursor=pointer]:
+                - generic [ref=e44] [cursor=pointer]:
+                  - generic [ref=e45] [cursor=pointer]: 󰁍
+                  - text: Back
+              - button "Sign in" [ref=e46] [cursor=pointer]:
+                - generic [ref=e47] [cursor=pointer]: Sign in
+            - paragraph [ref=e48]:
+              - link "Forgot password?" [ref=e49] [cursor=pointer]:
+                - /url: /auth/password_reset
+        - link [ref=e52] [cursor=pointer]:
+          - /url: https://bonline.com/
+        - generic [ref=e57]:
+          - text: © 2025 bOnline Limited, all rights reserved. Registered in England No. 7710947. VAT Reg. 121 4707 49.
+          - text: bOnline® is a registered trademark of bOnline. bOnline Ltd. Centrum House, 36 Station Road, Egham, Surrey, TW20 9LF
+      - generic: 
+  - img
+  - iframe [ref=e60]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e5]:
+        - link "Privacy" [ref=f1e6]:
+          - /url: https://www.google.com/intl/en/policies/privacy/
+        - generic [ref=f1e7]: "-"
+        - link "Terms" [ref=f1e8]:
+          - /url: https://www.google.com/intl/en/policies/terms/
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]:
+          - text: protected by
+          - strong [ref=f1e11]: reCAPTCHA
+        - generic [ref=f1e13]: "-"
+```

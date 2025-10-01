@@ -44,3 +44,10 @@ Inside that directory, you can run several commands:
 We suggest that you begin by typing:
 
     npx playwright test
+
+-----------------------------------------------------------------------------------------------------------------------
+Allure reporting
+      npm install --save-dev allure-playwright allure-commandline
+      npx playwright test
+      npx allure generate allure-results --clean -o allure-report
+      npx allure open allure-report

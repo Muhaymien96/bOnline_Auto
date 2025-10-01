@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                     
+    "module": "CommonJS",                   
+    "moduleResolution": "Node",
+    "types": ["node", "@playwright/test"],  
+    "strict": true,                         
+    "esModuleInterop": true,                
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,                   
+    "resolveJsonModule": true,              
+    "outDir": "dist"                        
+  },
+  "include": [
+    "tests/**/*.ts",
+    "pages/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
