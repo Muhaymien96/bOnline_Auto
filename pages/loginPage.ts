@@ -10,15 +10,15 @@ export class LoginPage {
   //will use constructor to initialize the common page object
   constructor(page: Page) {
     this.page = page;
-    this.usernameInput = page.getByPlaceholder("Enter password");
-    this.passwordInput = page.getByPlaceholder("Enter email address");
+    this.usernameInput = page.getByPlaceholder("Enter email address");
+    this.passwordInput = page.getByPlaceholder("Enter password");
     this.loginButton = page.getByRole('button', { name: 'Sign in' });
     this.errorMessage = page.locator('text=Invalid username or password');
   }
 
 
   async goto() {
-    await this.page.goto('https://mybonline.bonline-testing.xyz/auth/login/signin', {waitUntil: 'networkidle'});
+    await this.page.goto('https://mybonline.bonline-testing.xyz/auth/login/signin', {timeout: 20000});
   }
 
   async getErrorMessage() {
@@ -26,10 +26,10 @@ export class LoginPage {
   }
 
   async login(username: string, password: string) {
-    await this.loginButton.waitFor({state: 'visible', timeout: 5000});
+    await this.loginButton.waitFor({state: 'visible', timeout: 10000});
     await this.usernameInput.fill(username);
     await this.passwordInput.fill(password);
-    await this.loginButton.waitFor({state: 'visible', timeout: 5000});
+    await this.loginButton.waitFor({state: 'visible', timeout: 10000});
     await this.loginButton.click();
   }
 

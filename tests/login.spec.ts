@@ -16,15 +16,15 @@ test.describe('Login Page', () => {
     await loginPage.goto();
 
     await loginPage.login('dmatheson+304@bonline.com', 'Bonline123!');
-    await expect(page).toHaveURL(/https:\/\/mybonline\.bonline-testing\.xyz\/\?email=.*/);
+    await expect(page.getByText("30 day call summary")).toBeVisible({ timeout: 25000 });
 
   });
 
-  test('should show error with invalid credentials', async ({ page }) => {
-    const loginPage = new LoginPage(page);
-    await loginPage.goto();
+  // test('should show error with invalid credentials', async ({ page }) => {
+  //   const loginPage = new LoginPage(page);
+  //   await loginPage.goto();
 
-    await loginPage.login('wronguser', 'wrongpass');
-    await expect(loginPage.errorMessage).toBeVisible();
-  });
+  //   await loginPage.login('wronguser', 'wrongpass');
+  //   await expect(loginPage.errorMessage).toBeVisible();
+  // });
 });

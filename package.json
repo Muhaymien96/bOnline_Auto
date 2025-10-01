@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "clean": "rimraf test-results playwright-report allure-results allure-report reports"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -12,6 +16,7 @@
     "@playwright/test": "^1.55.1",
     "@types/node": "^24.5.2",
     "allure-commandline": "^2.34.1",
-    "allure-playwright": "^3.4.1"
+    "allure-playwright": "^3.4.1",
+    "rimraf": "^6.0.1"
   }
 }
